@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 620" fill="none">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14456E"/>
+      <stop offset="100%" stop-color="#082246"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="620" fill="url(#dbg)"/>
+  <circle cx="250" cy="220" r="78" fill="#D8EEF2" fill-opacity="0.16" stroke="#5ACCE0" stroke-opacity="0.4" stroke-width="2"/>
+  <path d="M115 510 C115 405, 175 345, 250 345 C325 345, 385 405, 385 510" fill="#D8EEF2" fill-opacity="0.14" stroke="#58BCB3" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="250" y="565" text-anchor="middle" fill="#D8EEF2" font-family="system-ui, sans-serif" font-size="16" font-weight="600" letter-spacing="1.5" opacity="0.78">DOCTOR PORTRAIT PLACEHOLDER</text>
+</svg>

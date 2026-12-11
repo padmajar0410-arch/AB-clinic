@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="tbg07" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DCF4F6"/>
+      <stop offset="100%" stop-color="#B5E5EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#tbg07)"/>
+  <circle cx="400" cy="230" r="88" fill="#FFFFFF" fill-opacity="0.72" stroke="#1F9B96" stroke-opacity="0.45" stroke-width="2"/>
+  <path d="M368 230 H432 M400 198 V262" stroke="#0A274E" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+  <text x="400" y="370" text-anchor="middle" fill="#0A274E" font-family="system-ui, sans-serif" font-size="20" font-weight="700" letter-spacing="2" opacity="0.75">TEETH WHITENING</text>
+  <text x="400" y="402" text-anchor="middle" fill="#466278" font-family="system-ui, sans-serif" font-size="14" font-weight="600" letter-spacing="1.5" opacity="0.8">REPLACEABLE TREATMENT IMAGE 07</text>
+</svg>

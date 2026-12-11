@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --navy-midnight: #0a274e;
+  --navy-navbar: #082246;
+  --navy-card: #0e325e;
+  --blue-royal: #133491;
+  --teal-medical: #1f9b96;
+  --aqua-accent: #5acce0;
+  --mint-teal: #58bcb3;
+  --ice-bg: #ecf8fa;
+  --ice-secondary: #d8f1f4;
+  --text-dark: #0a274e;
+  --text-secondary: #466278;
+  --text-light-on-dark: #d8eef2;
+}
+
+@theme inline {
+  --color-navy-midnight: var(--navy-midnight);
+  --color-navy-navbar: var(--navy-navbar);
+  --color-navy-card: var(--navy-card);
+  --color-blue-royal: var(--blue-royal);
+  --color-teal-medical: var(--teal-medical);
+  --color-aqua-accent: var(--aqua-accent);
+  --color-mint-teal: var(--mint-teal);
+  --color-ice-bg: var(--ice-bg);
+  --color-ice-secondary: var(--ice-secondary);
+  --color-text-dark: var(--text-dark);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-light-on-dark: var(--text-light-on-dark);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--ice-bg);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ecf8fa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f9b96;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0a274e;
+}

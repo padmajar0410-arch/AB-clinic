@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 500" fill="none">
+  <defs>
+    <linearGradient id="coatGrad" x1="0.2" y1="0.3" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6F4F7"/>
+    </linearGradient>
+    <linearGradient id="scrubGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1F9B96"/>
+      <stop offset="100%" stop-color="#0A274E"/>
+    </linearGradient>
+  </defs>
+  <!-- Subtle head & shoulders silhouette (neutral, non-photographic placeholder) -->
+  <circle cx="215" cy="128" r="56" fill="#D5ECEF" stroke="#1F9B96" stroke-opacity="0.35" stroke-width="2.5"/>
+  <path d="M188 184 L188 214 C188 228 242 228 242 214 L242 184 Z" fill="#C7E6EA"/>
+  <!-- Inner scrub V-neck -->
+  <path d="M168 214 L215 292 L262 214 Z" fill="url(#scrubGrad)"/>
+  <!-- White clinical coat -->
+  <path d="M92 498 C92 340, 128 238, 174 214 L215 296 L256 214 C302 238, 338 340, 338 498 Z" fill="url(#coatGrad)" stroke="#C3E2E8" stroke-width="2"/>
+  <!-- Coat lapels -->
+  <path d="M174 214 L152 292 L215 335" stroke="#B7DCE3" stroke-width="2.5" fill="none"/>
+  <path d="M256 214 L278 292 L215 335" stroke="#B7DCE3" stroke-width="2.5" fill="none"/>
+  <!-- Stethoscope / clinical badge accent -->
+  <rect x="242" y="308" width="52" height="28" rx="6" fill="#ECF8FA" stroke="#5ACCE0" stroke-width="1.5"/>
+  <line x1="252" y1="319" x2="284" y2="319" stroke="#0A274E" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  <line x1="252" y1="327" x2="274" y2="327" stroke="#1F9B96" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+</svg>
